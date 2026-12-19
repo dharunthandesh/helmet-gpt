@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0f14" />
+  <title>HELMET GPT — Demo Controller</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div>
+          <h1 id="app-title">HELMET GPT — Demo Controller</h1>
+          <p class="subtitle">Voice: en_US-lessac-medium (Piper) &middot; Manual playback</p>
+        </div>
+      </div>
+
+      <div class="global-controls">
+        <div id="global-status" class="global-status status-ready" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="global-status-text">Ready</span>
+        </div>
+
+        <button id="replay-last-btn" type="button" class="btn btn-secondary" disabled>
+          Replay Last
+        </button>
+
+        <button id="stop-all-btn" type="button" class="btn btn-stop" disabled>
+          Stop
+        </button>
+      </div>
+    </header>
+
+    <div id="banner" class="banner hidden" role="alert"></div>
+
+    <main id="scenarios-grid" class="scenarios-grid" aria-label="Demo scenarios">
+      <div class="loading-card">Loading scenarios&hellip;</div>
+    </main>
+
+    <footer class="footer">
+      <span id="footer-disclaimer">
+        Pre-generated Piper audio (en_US-lessac-medium). Distance and ETA values are scripted demonstration values, not live GPS measurements.
+      </span>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

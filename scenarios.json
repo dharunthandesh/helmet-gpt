@@ -1,0 +1,33 @@
+{
+  "app_title": "HELMET GPT — Demo Controller",
+  "disclaimer": "Scripted demonstration responses. Distance and ETA values are scripted placeholders, not live GPS measurements.",
+  "scenarios": [
+    {
+      "id": 1,
+      "label": "Scenario 1",
+      "title": "Destination selection",
+      "rider_dialogue": "Hey Helmet, navigate to Ashok Nagar.",
+      "speaker_response": "Navigating to Ashok Nagar. Shall I start navigation?",
+      "audio_file": "scenario_1.wav",
+      "scripted_note": null
+    },
+    {
+      "id": 2,
+      "label": "Scenario 2",
+      "title": "Navigation confirmation",
+      "rider_dialogue": "Yes, start navigation.",
+      "speaker_response": "Navigation started. Continue straight.",
+      "audio_file": "scenario_2.wav",
+      "scripted_note": null
+    },
+    {
+      "id": 3,
+      "label": "Scenario 3",
+      "title": "Distance and ETA",
+      "rider_dialogue": "How far is my destination and when will I reach there?",
+      "speaker_response": "Ashok Nagar is 3.8 kilometres away, and you will reach there in 12 minutes.",
+      "audio_file": "scenario_3.wav",
+      "scripted_note": "Scripted demo values — not live GPS"
+    }
+  ]
+}
